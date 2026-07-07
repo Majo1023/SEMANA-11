@@ -1,0 +1,8 @@
+La interfaz de la plataforma sería sencilla y fácil de usar.
+Debajo se mostraría una lista con todos los reportes disponibles 
+para que la comunidad pueda consultarlos y conocer su estado. Cada 
+reporte incluiría un botón para brindar apoyo y un contador que indique 
+cuántas personas lo han respaldado.
+
+Además, la interfaz solo mostraría la información necesaria para la participación, 
+protegiendo los datos personales de los usuarios y garantizando una experiencia clara y segura.

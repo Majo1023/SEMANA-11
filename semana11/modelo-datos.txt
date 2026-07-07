@@ -1,0 +1,35 @@
+Entidad: Reporte Comunitario
+
+Campos principales:
+
+id
+titulo
+descripcion
+ubicacion
+fecha_reporte
+estado
+
+Propósito:
+Registrar los reportes realizados 
+por la comunidad sobre situaciones que requieren atención o seguimiento, 
+permitiendo llevar un control del avance de cada caso.
+
+
+
+
+
+Entidad: Seguimiento
+
+Campos principales:
+
+id
+reporte_id
+responsable
+observacion
+fecha_actualizacion
+estado
+
+Propósito:
+Registrar las acciones realizadas sobre cada reporte comunitario, 
+dejando evidencia del seguimiento, las actualizaciones y el estado
+ del proceso para garantizar la transparencia.

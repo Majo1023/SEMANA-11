@@ -1,0 +1,12 @@
+El login este el proceso mediante el cual una persona se
+identifica en una aplicación utilizando sus credenciales, 
+como un usuario y una contraseña, para acceder a las funciones autorizadas.
+
+Algunas rutas deben estar protegidas porque contienen información privada 
+o permiten realizar acciones importantes, como modificar o eliminar registros. 
+Solo los usuarios con los permisos adecuados deben tener acceso a ellas.
+
+Además, no se debe exponer públicamente información sensible como contraseñas, 
+documentos de identidad, direcciones, números de teléfono, correos electrónicos,
+claves de acceso, tokens o cualquier dato personal que pueda poner en riesgo la seguridad 
+y la privacidad de la comunidad.
